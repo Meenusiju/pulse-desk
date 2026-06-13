@@ -9,6 +9,7 @@ const navItems = [
   { href: "/challenges", label: "Challenges", icon: "◆" },
   { href: "/coach", label: "AI Coach", icon: "✦" },
   { href: "/hr-intelligence", label: "HR Intel", icon: "◎" },
+  { href: "/docs", label: "Docs", icon: "◻" },
 ];
 
 export function Sidebar() {
