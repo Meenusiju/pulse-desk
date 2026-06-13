@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash .specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(SPECIFY_FEATURE_DIRECTORY=\"specs/001-pulsedesk-wellness-os\" bash .specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(SPECIFY_FEATURE_DIRECTORY=\"specs/001-pulsedesk-wellness-os\" bash .specify/scripts/bash/setup-tasks.sh --json)",
+      "Bash(cp /tmp/pd-scaffold/package.json /tmp/pd-scaffold/package-lock.json /tmp/pd-scaffold/tsconfig.json /tmp/pd-scaffold/next.config.ts /tmp/pd-scaffold/postcss.config.mjs /tmp/pd-scaffold/eslint.config.mjs /tmp/pd-scaffold/next-env.d.ts \"c:/Users/user/Documents/pulse-desk/\")",
+      "Bash(cp /tmp/pd-scaffold/README.md \"c:/Users/user/Documents/pulse-desk/README.md\")",
+      "Bash(cp -r /tmp/pd-scaffold/src \"c:/Users/user/Documents/pulse-desk/\")",
+      "Bash(cp -r /tmp/pd-scaffold/public \"c:/Users/user/Documents/pulse-desk/\")",
+      "Bash(node -e \"const d=require\\('./package.json'\\); console.log\\('next:', d.dependencies.next\\)\")"
+    ]
+  }
+}

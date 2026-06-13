@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "src/app/api/copilotkit/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/mastra/[...path]/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}

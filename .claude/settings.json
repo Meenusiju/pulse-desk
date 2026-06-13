@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); exports=d.get\\('exports',{}\\); print\\(list\\(exports.keys\\(\\)\\)[:30]\\)\")",
+      "Bash(node -e \"const p=require\\('./node_modules/@mastra/core/package.json'\\); const ex=p.exports||{}; console.log\\(Object.keys\\(ex\\).slice\\(0,30\\)\\)\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
